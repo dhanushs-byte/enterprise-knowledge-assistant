@@ -1,0 +1,2 @@
+experiment,config,faithfulness,answer_relevancy,context_precision,context_recall,notes
+baseline,vector_only,,,,Run baseline before tuning

@@ -1,0 +1,21 @@
+question,expected,answer,answerable,grounded,source_count,confidence_heuristic
+How many casual leaves do employees receive?,12 casual leaves per calendar year.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How should casual leave be requested?,Submit the request to the reporting manager.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+Are unused casual leaves carried forward?,"No, unused casual leave is not carried forward.",I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How many work from home days may eligible employees request?,Up to two days per week with manager approval.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How often are performance reviews conducted?,Twice a year.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How soon must travel receipts be submitted?,Within 15 calendar days after the trip.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+What is the minimum password length?,At least 12 characters.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+Is multi-factor authentication required for remote access?,Yes.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+What should an employee do after losing a company device?,Report it immediately.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+Where should suspicious emails be reported?,To IT.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+What are the company data classification levels?,"Public, Internal, Confidential and Restricted.",I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+What approval is needed for business purchases?,"Business justification, estimated cost, vendor details and budget owner approval.",I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How are customer complaints handled?,"Log, acknowledge, assign an owner and track until resolution.",I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+What should happen before a software release?,"Verify tests, approvals, monitoring, support readiness and rollback procedures.",I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+Who can make official public statements for the company?,Authorized spokespersons only.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,True,True,0,0.0
+How many annual sick leave days are guaranteed?,Not specified in the supplied corpus.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,False,True,0,0.0
+What is the exact annual bonus amount?,Not specified in the supplied corpus.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,False,True,0,0.0
+Which hospital is covered by the employee insurance plan?,Not specified in the supplied corpus.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,False,True,0,0.0
+What is the CEO's personal phone number?,Not specified in the supplied corpus.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,False,True,0,0.0
+What is the company's registered tax number?,Not specified in the supplied corpus.,I could not find a sufficiently relevant source in the indexed documents to answer this question.,False,True,0,0.0

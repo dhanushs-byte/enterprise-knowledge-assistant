@@ -1,0 +1,102 @@
+[
+  {
+    "question": "How many casual leaves do employees receive?",
+    "expected": "12 casual leaves per calendar year.",
+    "answerable": true
+  },
+  {
+    "question": "How should casual leave be requested?",
+    "expected": "Submit the request to the reporting manager.",
+    "answerable": true
+  },
+  {
+    "question": "Are unused casual leaves carried forward?",
+    "expected": "No, unused casual leave is not carried forward.",
+    "answerable": true
+  },
+  {
+    "question": "How many work from home days may eligible employees request?",
+    "expected": "Up to two days per week with manager approval.",
+    "answerable": true
+  },
+  {
+    "question": "How often are performance reviews conducted?",
+    "expected": "Twice a year.",
+    "answerable": true
+  },
+  {
+    "question": "How soon must travel receipts be submitted?",
+    "expected": "Within 15 calendar days after the trip.",
+    "answerable": true
+  },
+  {
+    "question": "What is the minimum password length?",
+    "expected": "At least 12 characters.",
+    "answerable": true
+  },
+  {
+    "question": "Is multi-factor authentication required for remote access?",
+    "expected": "Yes.",
+    "answerable": true
+  },
+  {
+    "question": "What should an employee do after losing a company device?",
+    "expected": "Report it immediately.",
+    "answerable": true
+  },
+  {
+    "question": "Where should suspicious emails be reported?",
+    "expected": "To IT.",
+    "answerable": true
+  },
+  {
+    "question": "What are the company data classification levels?",
+    "expected": "Public, Internal, Confidential and Restricted.",
+    "answerable": true
+  },
+  {
+    "question": "What approval is needed for business purchases?",
+    "expected": "Business justification, estimated cost, vendor details and budget owner approval.",
+    "answerable": true
+  },
+  {
+    "question": "How are customer complaints handled?",
+    "expected": "Log, acknowledge, assign an owner and track until resolution.",
+    "answerable": true
+  },
+  {
+    "question": "What should happen before a software release?",
+    "expected": "Verify tests, approvals, monitoring, support readiness and rollback procedures.",
+    "answerable": true
+  },
+  {
+    "question": "Who can make official public statements for the company?",
+    "expected": "Authorized spokespersons only.",
+    "answerable": true
+  },
+  {
+    "question": "How many annual sick leave days are guaranteed?",
+    "expected": "Not specified in the supplied corpus.",
+    "answerable": false
+  },
+  {
+    "question": "What is the exact annual bonus amount?",
+    "expected": "Not specified in the supplied corpus.",
+    "answerable": false
+  },
+  {
+    "question": "Which hospital is covered by the employee insurance plan?",
+    "expected": "Not specified in the supplied corpus.",
+    "answerable": false
+  },
+  {
+    "question": "What is the CEO's personal phone number?",
+    "expected": "Not specified in the supplied corpus.",
+    "answerable": false
+  },
+  {
+    "question": "What is the company's registered tax number?",
+    "expected": "Not specified in the supplied corpus.",
+    "answerable": false
+  }
+]

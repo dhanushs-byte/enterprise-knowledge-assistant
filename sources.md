@@ -1,0 +1,1 @@
+# Sources\n\nThis starter corpus contains 52 generated internal-policy examples created for training and demonstration. They are synthetic and are not legal, HR, security or financial advice. Replace or supplement them with approved company documents before production use.\n
